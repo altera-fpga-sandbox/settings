@@ -1,0 +1,74 @@
+[
+    {
+        "url": "https://github.com/altera-fpga/agilex-ed-robotics"
+    },
+    {
+        "url": "https://github.com/altera-fpga/agilex-ed-drive-on-chip"
+    },
+    {
+        "url": "https://github.com/altera-fpga/agilex5-ed-camera"
+    },
+    {
+        "url": "https://github.com/altera-fpga/agilex7f-nios-ed"
+    },
+    {
+        "url": "https://github.com/altera-fpga/agilex5e-nios-ed"
+    },
+    {
+        "url": "https://github.com/altera-fpga/agilex5-ed-tsn-sgmii"
+    },
+    {
+        "url": "https://github.com/altera-fpga/agilex5e-ed-gsrd"
+    },
+    {
+        "url": "https://github.com/altera-fpga/agilex3c-nios-ed"
+    },
+    {
+        "url": "https://github.com/altera-fpga/agilex5-ed-pcie-rp"
+    },
+    {
+        "url": "https://github.com/altera-fpga/agilex5-ed-ethernet"
+    },
+    {
+        "url": "https://github.com/altera-fpga/agilex5-ed-ptp"
+    },
+    {
+        "url": "https://github.com/altera-fpga/agilex7-ed-ptp"
+    },
+    {
+        "url": "https://github.com/altera-fpga/agilex7-ed-pcie-rp"
+    },
+    {
+        "url": "https://github.com/altera-fpga/cyclonev-ed-hps-baseline"
+    },
+    {
+        "url": "https://github.com/altera-fpga/arria10-ed-hps-baseline"
+    },
+    {
+        "url": "https://github.com/altera-fpga/stratix10-ed-hps-baseline"
+    },
+    {
+        "url": "https://github.com/altera-fpga/agilex7-ed-hps-baseline"
+    },
+    {
+        "url": "https://github.com/altera-fpga/agilex5-ed-hps-baseline"
+    },
+    {
+        "url": "https://github.com/altera-fpga/agilex3-ed-hps-baseline"
+    },
+    {
+        "url": "https://github.com/altera-fpga/agilex27-ed-hps-baseline"
+    },
+    {
+        "url": "https://github.com/altera-fpga/agilex9-ed-hps-baseline"
+    },
+    {
+        "url": "https://github.com/altera-fpga/agilex5-ed-hps-fpga-bridges"
+    },
+    {
+        "url": "https://github.com/altera-fpga/agilex27-ed-hps-fpga-bridges"
+    },
+    {
+        "url": "https://github.com/altera-fpga/agilex5-ed-platform-management"
+    }
+]
