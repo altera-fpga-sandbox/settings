@@ -1,4 +1,4 @@
-# settings
+# settings (Sandbox only - do not use for production)
 Contains configuration files and scripts for the altera-fpga Github site
 
 ## Flow for Adding Example Designs into Quartus
